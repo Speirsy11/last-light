@@ -1,0 +1,9 @@
+{
+  "name": "last-light",
+  "private": true,
+  "scripts": {
+    "test": "node tests/traversal.cjs && node tests/field-touch.cjs",
+    "benchmark": "node tests/benchmark.cjs"
+  },
+  "devDependencies": { "playwright": "1.61.1" }
+}
